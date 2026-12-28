@@ -1,0 +1,41 @@
+# Unreal-generated data; keep Config, Content, Source, and authored Build files.
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/StagedBuilds/
+/Packaged/
+/Plugins/**/Intermediate/
+/Plugins/**/DerivedDataCache/
+/Plugins/**/Saved/
+/Build/*/FileOpenOrder/
+
+# IDE and generated project files.
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.code-workspace
+*.xcodeproj/
+*.xcworkspace/
+
+# Local tooling, credentials, and operating-system files.
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep plugin binaries eligible for tracking: binary-only plugins may need them.
+# Keep __ExternalActors__ and __ExternalObjects__: they contain map data.
