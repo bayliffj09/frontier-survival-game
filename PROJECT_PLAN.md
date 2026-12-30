@@ -1,7 +1,9 @@
 # Frontier Survival: project plan
 
 ## Starting point
-The existing UE 5.9 Blueprint project contains the Third Person template, Enhanced Input assets, mannequin characters, and a prototype map. The startup map is `/Game/ThirdPerson/Lvl_ThirdPerson`; the configured game mode is `BP_ThirdPersonGameMode`. No carriage gameplay has been implemented by this setup.
+The existing UE 5.9 Blueprint project contains the Third Person template, Enhanced Input assets, mannequin characters, and a prototype map. The startup map remains `/Game/ThirdPerson/Lvl_ThirdPerson`; the configured project game mode remains `BP_ThirdPersonGameMode`.
+
+The `feature/carriage-prototype` work adds a separate `/Game/Frontier/Maps/Lvl_CarriagePrototype` with a placeholder carriage, follow camera, drive/park controls, and E-based character possession transitions. Three new Blueprints compile successfully through Unreal 5.9. All 40 automated Play-in-Editor checks passed on 2026-12-30, and the user confirmed the requested manual visual, steering/reversing, wall-collision, moving-exit, and re-entry checks passed. The core placeholder carriage-to-character loop is verified on the flat test map. See `Docs/CarriagePrototype.md` for evidence and limitations; terrain handling, acceleration tuning, and camera orbit remain follow-up work.
 
 ## Milestone 1: carriage-to-character loop
 Goal: the player starts driving a placeholder carriage, parks, gets out, walks around in third person, and gets back into the same carriage.
